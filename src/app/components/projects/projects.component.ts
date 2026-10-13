@@ -25,6 +25,13 @@ interface Project {
 export class ProjectsComponent implements OnInit, OnDestroy {
   projects: Project[] = [
     {
+      name: 'Dentics: sistema de gestión para consultorios dentales',
+      year: '2026',
+      description: 'Sistema web para administrar consultorios dentales con varias sedes: agenda de citas y lista de espera, pacientes, historia clínica en formato MSP 033 con diagnósticos CIE-10, inventario de materiales y equipos, planes de pago y abonos, y un portal para pacientes. Backend con arquitectura modular y hexagonal, autenticación JWT por roles, y despliegue dockerizado en un VPS con una base de datos e instancia por clínica, HTTPS con Caddy y CI/CD con GitHub Actions.',
+      technologies: ['Spring Boot', 'Angular', 'PostgreSQL', 'Docker', 'GitHub Actions'],
+      images: [],
+    },
+    {
       name: 'Middleware para marcadora láser industrial SUNINE K‑Series',
       year: '2026',
       description: 'Middleware en Node.js que implementa el protocolo propietario del fabricante (tramas ASCII con checksum sobre TCP/IP) para controlar de forma remota una máquina de marcado láser CO2 industrial. Incluye un editor visual en Angular (SVG) para posicionar, rotar y editar los objetos a marcar, y telemetría de producción en tiempo real mediante WebSockets.',
@@ -34,8 +41,8 @@ export class ProjectsComponent implements OnInit, OnDestroy {
     {
       name: 'Sistema de gestión de tickets con definición de procesos',
       year: '2026',
-      description: 'Aplicación web basada en microservicios para la gestión de tickets y definición de flujos de trabajo personalizados. Sistema escalable que permite configurar distintos tipos de tickets y procesos, más allá del soporte de TI. Incluye actualización de tickets en tiempo real, autenticación con Keycloak y despliegue con Docker.',
-      technologies: ['Spring Boot', 'Angular', 'WebSockets', 'Keycloak', 'Docker', 'Microservicios'],
+      description: 'Aplicación web basada en microservicios para la gestión de tickets y definición de flujos de trabajo personalizados. Sistema escalable que permite configurar distintos tipos de tickets y procesos, más allá del soporte de TI. Incluye actualización de tickets en tiempo real, autenticación con Keycloak y despliegue con Docker y Kubernetes.',
+      technologies: ['Spring Boot', 'Angular', 'WebSockets', 'Keycloak', 'Docker', 'Kubernetes', 'Microservicios'],
       images: [],
     },
     {

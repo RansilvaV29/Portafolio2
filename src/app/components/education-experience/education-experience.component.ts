@@ -41,7 +41,7 @@ export class EducationExperienceComponent {
       certificateUrl:
         'https://politecnicodecolombia.edu.co/contable/app/certificados/pages/certificado.php?Id=9PvdWVq6BwwM4DyxJEZM',
     },
-    { title: 'Certified Ethical Hacker (CEH)', institution: 'Cisco Networking Academy', period: '2025' },
+    { title: 'Ethical Hacker', institution: 'Cisco Networking Academy', period: '2025' },
     { title: 'Linux Essentials', institution: 'Cisco Networking Academy', period: '2025' },
   ];
 

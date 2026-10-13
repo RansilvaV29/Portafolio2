@@ -58,6 +58,8 @@ export class AboutmeComponent {
       note: 'Despliegue, seguridad y administración',
       items: [
         { name: 'Docker', icon: 'https://img.icons8.com/color/96/docker.png' },
+        { name: 'Kubernetes', icon: 'https://img.icons8.com/color/96/kubernetes.png' },
+        { name: 'GitHub Actions', icon: 'https://img.icons8.com/color/96/github--v1.png' },
         { name: 'Keycloak', icon: 'assets/icons/keycloak.png' },
         { name: 'WildFly', icon: 'assets/icons/wildfly.png' },
         { name: 'Git', icon: 'https://img.icons8.com/color/96/git.png' },
