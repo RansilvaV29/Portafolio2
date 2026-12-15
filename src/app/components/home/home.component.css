@@ -228,3 +228,8 @@
 		grid-template-columns: 1fr;
 	}
 }
+
+/* El correo ocupa toda la fila para que no se corte */
+.label-spec > div:last-child {
+	grid-column: 1 / -1;
+}

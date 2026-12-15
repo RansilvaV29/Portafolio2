@@ -25,11 +25,47 @@ interface Project {
 export class ProjectsComponent implements OnInit, OnDestroy {
   projects: Project[] = [
     {
+      name: 'Gestión de quejas, reclamos y producto no conforme',
+      year: '2026',
+      description: 'Módulo para el área de calidad de una fábrica de etiquetas, desde el levantamiento del proceso y el diagrama BPMN hasta las pruebas con usuarios. Registra solicitudes a partir de la factura o la orden de producción, guarda evidencias, guía el análisis de causa raíz (Ishikawa y 5 porqués) y genera los informes en PDF. Backend por capas, micro frontend en Angular y permisos por rol con Keycloak.',
+      technologies: ['Spring Boot', 'Angular', 'PostgreSQL', 'Keycloak', 'Micro frontends', 'Docker', 'Kubernetes'],
+      images: ['assets/quejas-1.png', 'assets/quejas-2.png'],
+    },
+    {
+      name: 'App de soporte técnico en campo',
+      year: '2026',
+      description: 'Aplicación en Flutter, para Android y web, con la que los técnicos gestionan sus visitas: planificación semanal, órdenes de servicio con fotos y firma, equipos, bodegas de repuestos y mapas. El backend en Spring Boot maneja roles y permisos, sesiones JWT con rotación de tokens, aprobación de órdenes, reportes y generación de PDF.',
+      technologies: ['Flutter', 'Spring Boot', 'PostgreSQL', 'JWT', 'Docker', 'Kubernetes'],
+      images: ['assets/soporte-1.png'],
+    },
+    {
+      name: 'Despachos y rutas de entrega',
+      year: '2026',
+      description: 'Módulo de bodega que lleva cada factura o guía de remisión desde la carga hasta la entrega, sea en ruta propia, retiro en planta o transportista externo. Incluye planes de viaje por vehículo y chofer, puntos de entrega en el mapa, hoja de ruta en PDF y registro de entregas y novedades.',
+      technologies: ['Spring Boot', 'Angular', 'PostgreSQL', 'Micro frontends', 'Docker', 'Kubernetes'],
+      images: [],
+    },
+    {
+      name: 'Plataforma de desarrollo con Kubernetes y GitOps',
+      year: '2026',
+      description: 'Entorno de desarrollo montado desde cero en un VPS con k3s para microservicios y micro frontends. Cada push compila la imagen con GitHub Actions, la publica en un registro Harbor propio y Argo CD la despliega desde Git. Incluye certificados TLS automáticos, secretos cifrados con Sealed Secrets, Keycloak, PostgreSQL y un servidor asegurado (SSH solo con llave, firewall y Fail2ban).',
+      technologies: ['Kubernetes', 'Argo CD', 'GitHub Actions', 'Docker', 'Keycloak', 'Linux'],
+      images: [],
+    },
+    {
+      name: 'HidroSentinel: monitoreo de riesgo sanitario marino',
+      year: '2026',
+      description: 'Proyecto de titulación desarrollado en equipo de dos. Plataforma que gestiona boyas y sensores, procesa cargas masivas de telemetría en CSV, calcula estadísticas por período y alerta cuando una lectura cruza su umbral de riesgo. Usa PostgreSQL para los datos relacionales e InfluxDB para las series temporales.',
+      technologies: ['React', 'Node.js', 'Express', 'PostgreSQL', 'InfluxDB', 'Docker'],
+      images: ['assets/hidrosentinel-1.png', 'assets/hidrosentinel-2.png', 'assets/hidrosentinel-3.png'],
+      github: 'https://github.com/AllanPanchi/Sistema_Sensores_2026',
+    },
+    {
       name: 'Dentics: sistema de gestión para consultorios dentales',
       year: '2026',
-      description: 'Sistema web para administrar consultorios dentales con varias sedes: agenda de citas y lista de espera, pacientes, historia clínica en formato MSP 033 con diagnósticos CIE-10, inventario de materiales y equipos, planes de pago y abonos, y un portal para pacientes. Backend con arquitectura modular y hexagonal, autenticación JWT por roles, y despliegue dockerizado en un VPS con una base de datos e instancia por clínica, HTTPS con Caddy y CI/CD con GitHub Actions.',
+      description: 'Sistema web para administrar consultorios dentales con varias sedes: agenda de citas y lista de espera, pacientes, historia clínica en formato MSP 033 con diagnósticos CIE-10, inventario con control de vencimientos, mantenimiento de equipos, planes de pago y abonos, reportes de ingresos y un portal para pacientes. Backend con arquitectura modular y hexagonal, autenticación JWT por roles, y despliegue dockerizado en un VPS con una base de datos e instancia por clínica, HTTPS con Caddy, respaldos diarios cifrados fuera del servidor y CI/CD con GitHub Actions.',
       technologies: ['Spring Boot', 'Angular', 'PostgreSQL', 'Docker', 'GitHub Actions'],
-      images: [],
+      images: ['assets/dentics-1.png', 'assets/dentics-2.png', 'assets/dentics-3.png', 'assets/dentics-4.png'],
     },
     {
       name: 'Middleware para marcadora láser industrial SUNINE K‑Series',
@@ -44,6 +80,13 @@ export class ProjectsComponent implements OnInit, OnDestroy {
       description: 'Aplicación web basada en microservicios para la gestión de tickets y definición de flujos de trabajo personalizados. Sistema escalable que permite configurar distintos tipos de tickets y procesos, más allá del soporte de TI. Incluye actualización de tickets en tiempo real, autenticación con Keycloak y despliegue con Docker y Kubernetes.',
       technologies: ['Spring Boot', 'Angular', 'WebSockets', 'Keycloak', 'Docker', 'Kubernetes', 'Microservicios'],
       images: [],
+    },
+    {
+      name: 'Proyección de consumo de materia prima',
+      year: '2026',
+      description: 'Herramienta en Python que lee el historial de consumo desde SQL Server, clasifica cada material por importancia (ABC) y tipo de demanda, y elige el modelo de pronóstico con menor error histórico, incluido Croston para demanda intermitente. Entrega proyecciones mensuales, trimestrales, semestrales y anuales en Excel.',
+      technologies: ['Python', 'Pandas', 'SQL Server'],
+      images: ['assets/consumos-1.png'],
     },
     {
       name: 'Sistema de toma de inventario para materia prima',

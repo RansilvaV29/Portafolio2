@@ -53,10 +53,13 @@ export class EducationExperienceComponent {
       current: true,
       points: [
         'Desarrollo Full Stack de una plataforma para el control de producción en la industria de etiquetas, incluyendo gestión de inventario y consumo de materia prima.',
-        'Monitoreo y administración de la infraestructura de red y servidor de la empresa.',
-        'Administración del entorno Microsoft 365 y gestión de usuarios.',
+        'Desarrollo de módulos con Spring Boot y Angular para calidad, soporte técnico y despachos, desde el levantamiento del proceso con cada área hasta las pruebas con usuarios.',
+        'Desarrollo en Flutter de la aplicación para los técnicos de soporte en campo.',
+        'Implementación del entorno de desarrollo sobre Kubernetes, con despliegue continuo mediante GitHub Actions y Argo CD.',
+        'Consultas, reportes y proyecciones de consumo de materia prima con SQL Server, Reporting Services y Python.',
+        'Administración de servidores, red y Microsoft 365, y soporte a usuarios.',
       ],
-      technologies: ['Angular', 'Node.js', 'Express', 'SQL Server', 'WebSockets', 'Microsoft 365'],
+      technologies: ['Spring Boot', 'Angular', 'Flutter', 'Node.js', 'PostgreSQL', 'SQL Server', 'Python', 'Kubernetes', 'Argo CD', 'Microsoft 365'],
     },
     {
       position: 'Pasante de Desarrollo de Software',
